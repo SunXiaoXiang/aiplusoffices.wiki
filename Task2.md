@@ -101,8 +101,8 @@
 错误的示范：
 1. 我将两份数据扔进小浣熊，并结果做分析，并给出人才画像
 	1. 通过他一顿分析
-	2. ![[Pasted image 20250313120905.png]]
-	3. 人才画像![[Pasted image 20250313120932.png]]
+	2. ![](https://github.com/SunXiaoXiang/aiplusoffices/blob/main/imgs/task2/01.png)
+	3. 人才画像![](https://github.com/SunXiaoXiang/aiplusoffices/blob/main/imgs/task2/02.png)
 	4. 跟进要求，希望他分析 JD 的薪酬范围
 	5. ![[Pasted image 20250313121043.png]]
 	6. 这时候已经发现，北京的薪酬明显有异常了，可能是数据的问题，看了表，对于薪酬部分，有按年/月/日/小时等不同表述，且有 13 14 16 薪的整体说明，小浣熊并没有识别。
@@ -112,7 +112,7 @@
 2. 让小浣熊协助检查字段，比计算出标准的年薪（按照 默认 12 薪 22 天 8 小时的换算逻辑）
 	小浣熊好像有点弱，可能因为没有推理，一直算不清楚 K 和其他的换算关系
 	上 deepseek，将同样的 prompt 提供，他会计算
-	![[Pasted image 20250313130931.png]]
+	![](https://github.com/SunXiaoXiang/aiplusoffices/blob/main/imgs/task2/03.png)
 	 还提供 python 转换脚本
 ```python
 	 import pandas as pd 
